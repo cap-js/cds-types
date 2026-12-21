@@ -112,6 +112,12 @@ export class Request<
   error (status: number, message?: string, target?: string, args?: any[]): Error
   error (status: number, target?: string, args?: any[]): Error
 
+  /**
+   * Rejects the request immediately with errors collected by `req.error(...)`.
+   * With one collected error, throws that error. With multiple collected errors,
+   * throws an error with code `MULTIPLE_ERRORS` and all collected errors in `details`.
+   */
+  reject (): never
   reject (message: string, target?: string, args?: any[]): never
   reject (status: number, message?: string, target?: string, args?: any[]): never
 
