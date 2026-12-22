@@ -16,6 +16,10 @@ updates:
       dependency-type: "production"
     development-dependencies:
       dependency-type: "development"
+    security-updates:
+      applies-to: security-updates
+      patterns:
+        - "*"
   ignore:
     - dependency-name: "chai"
         # chai 5 doesn't work atm w/ cds.test
