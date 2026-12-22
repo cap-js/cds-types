@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 ### Deprecated
 ### Removed
 ### Fixed
+- Added the missing `Request.reject(): never` overload for rejecting requests with collected errors.
 ### Security
 
 ## [0.20.0] - 2026-09-23
