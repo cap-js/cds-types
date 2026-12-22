@@ -213,6 +213,11 @@ srv.before('*', async req => {
   req.entity
 })
 
+srv.before('*', req => {
+  req.error('Validation failed')
+  testType<never>(req.reject())
+})
+
 srv.after('*', (results, req) => {
   req.data
   results[0]
